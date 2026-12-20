@@ -1,0 +1,48 @@
+┌─────────────────────────────────────────────────────────┐
+│           ANDROID → FIRMWARE WORKFLOW                   │
+│           (No PC Required)                               │
+├─────────────────────────────────────────────────────────┤
+│                                                          │
+│  Step 1: EDIT CODE ON ANDROID                            │
+│  ─────────────────────────                              │
+│  • Use Acode, Sketchware, or GitHub Mobile app           │
+│  • Clone your repo in Acode                              │
+│  • Edit src/main.cpp directly on the phone               │
+│  • Commit & push via GitHub Mobile or Acode + git        │
+│                                                          │
+│  Step 2: BUILD VIA GITHUB ACTIONS                        │
+│  ──────────────────────────────                          │
+│  • Open GitHub app on phone                              │
+│  • Go to Actions tab → "Build ESP32-C5 Firmware"         │
+│  • Tap "Run workflow" (workflow_dispatch)                │
+│  • Or just push a commit → auto-builds                   │
+│  • Wait ~2-3 minutes                                     │
+│                                                          │
+│  Step 3: DOWNLOAD .BIN                                   │
+│  ──────────────────────────                              │
+│  • Go to Actions → latest run → Artifacts                │
+│  • Download firmware-bin.zip                             │
+│  • Extract → you get .bin and .elf                       │
+│                                                          │
+│  Step 4: FLASH TO ESP32-C5                               │
+│  ───────────────────────────                             │
+│  Option A: Use esptool-web (Chrome on Android)           │
+│    • Open https://espressif.github.io/esptool-js/         │
+│    • Connect ESP32-C5 via USB-OTG                        │
+│    • Select port, flash the .bin                          │
+│                                                          │
+│  Option B: Use OTA (if already running old firmware)     │
+│    • Menu → OTA Update → pulls from GitHub Releases      │
+│    • No cable needed at all                              │
+│                                                          │
+│  Option C: Use Serial app (e.g., Serial USB Terminal)    │
+│    • Send AT commands via serial to trigger OTA          │
+│                                                          │
+│  Step 5: TEST & ITERATE                                  │
+│  ──────────────────────────                              │
+│  • Use buttons on ESP32-C5 to navigate menus             │
+│  • Or open serial monitor from Android (USB-OTG)         │
+│  • Type commands: UP, DOWN, ENTER, STATUS, HELP          │
+│  • Fix bugs → push → rebuild → repeat                    │
+│                                                          │
+└─────────────────────────────────────────────────────────┘

@@ -1,0 +1,51 @@
+╔══════════════════════════════════════════╗
+║  ESP32-C5 Mini Security Testing Toolkit  ║
+║  Version: 1.0.0                          ║
+╚══════════════════════════════════════════╝
+
+┌─────────── MENU ───────────┐
+▶ [0] 📡 Wi-Fi Scan
+  [1] 🔑 WPS Pixie Dust
+  [2] 💣 Deauth Attack    [OFF]
+  [3] 👿 Evil Twin         [OFF]
+  [4] 📶 Custom AP
+  [5] 🎭 MAC Config
+└────────────────────────────┘
+
+─── SERIAL COMMANDS ───
+  UP      → Navigate up
+  DOWN    → Navigate down
+  ENTER   → Select / Execute
+  1-0     → Quick select by number
+  PAGE    → Next menu page
+  STATUS  → Show all module status
+  HELP    → Show this help
+───────────────────────
+
+User types: 0
+▶ Executing: 📡 Wi-Fi Scan
+───────────────────────
+📡 Scanning Wi-Fi networks...
+Found 8 networks:
+  1. [MyHomeWiFi]     CH:6   RSSI:-42 dBm  🔒 WPA2
+  2. [CoffeeShop]     CH:1   RSSI:-67 dBm  🔒 WPA2
+  3. [NETGEAR-5G]     CH:44  RSSI:-71 dBm  🔒 WPA2
+  4. [ESP_IoT_Open]   CH:11  RSSI:-78 dBm  🔓 OPEN
+  5. [GuestNetwork]   CH:6   RSSI:-82 dBm  🔒 WPA2
+  6. [TP-Link_4A2F]   CH:1   RSSI:-85 dBm  🔒 WPA2
+  7. [NeighborWiFi]   CH:11  RSSI:-88 dBm  🔒 WPA3
+  8. [Hidden_SSID]    CH:6   RSSI:-91 dBm  🔒 WPA2
+───────────────────────
+
+User types: STATUS
+╔═══════ STATUS ═══════╗
+📡 Wi-Fi Networks: 8 found
+🔑 Pixie Dust: READY
+💣 Deauth: IDLE
+👿 Evil Twin: IDLE
+📶 Custom AP: IDLE
+🎭 MAC: 4C:11:AE:00:12:34
+🔵 BLE Devices: 3
+🔁 Repeater: IDLE
+⬆️ OTA: v1.0.0 | update available: NO
+╚═══════════════════════╝

@@ -1,0 +1,15 @@
+esp32-c5-toolkit/
+├── .github/
+│   └── workflows/
+│       └── build-firmware.yml      ← GitHub Actions CI/CD
+├── src/
+│   └── main.cpp                    ← Complete source (above)
+├── include/
+│   └── README                      ← Placeholder
+├── platformio.ini                  ← Build configuration
+├── README.md                       ← Project documentation
+└── .gitignore
+    .pio/
+    .vscode/
+    *.bin
+    *.elf

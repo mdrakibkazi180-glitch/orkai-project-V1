@@ -1,9 +1,7 @@
 #include <Arduino.h>
 #include <WiFi.h>
 #include <WiFiAP.h>
-#include <BLEDevice.h>
-#include <BLEScan.h>
-#include <BLEAdvertisedDevice.h>
+#include <NimBLEDevice.h>
 #include <ESPmDNS.h>
 #include <WebServer.h>
 #include <Update.h>
@@ -53,7 +51,7 @@ int       deauthPackets  = 0;
 String    wpsTarget      = "";
 
 // BLE Scan
-BLEScan*  pBLEScan       = nullptr;
+NimBLEScan* pBLEScan = nullptr;
 
 // ─── MODULE REGISTRY ──────────────────────────────────────────
 struct ModuleEntry {
